@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bye Bye Poux</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #f5fff9;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+    header {
+  background: #7ee2b8;
+  padding: 20px;
+  text-align: center;
+
+  top: 0;
+  z-index: 1000;
+}
+
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 32px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #1f2933;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to bottom, #dffff1, #f5fff9);
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #1ea672;
+      color: white;
+      padding: 14px 24px;
+      border-radius: 10px;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #16855b;
+    }
+
+    section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  width: 100%;
+  margin: auto;
+}
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 34px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #1ea672;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input,
+    textarea {
+      padding: 14px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #1f2933;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: auto;
+      marginheight: 60px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 30px;
+      }
+
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Bye Bye Poux</h1>
+
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Élimination des poux à domicile</h2>
+
+    <p>
+      Une solution rapide, douce et efficace pour éliminer les poux
+      et les lentes pour toute la famille.
+    </p>
+
+    <a href="#contact" class="btn">
+      Prendre rendez-vous
+    </a>
+  </section>
+
+  <section id="services">
+    <h2>Nos Services</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Diagnostic</h3>
+
+        <p>
+          Vérification complète des cheveux afin de détecter
+          les poux et les lentes rapidement.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Traitement Complet</h3>
+
+        <p>
+          Élimination minutieuse des poux et lentes avec
+          une méthode douce et adaptée.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Conseils Prévention</h3>
+
+        <p>
+          Accompagnement et conseils pour éviter
+          une nouvelle infestation.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="tarifs">
+    <h2>Tarifs</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <h3>Enfant</h3>
+        <p>À partir de 35€</p>
+      </div>
+
+      <div class="card">
+        <h3>Adulte</h3>
+        <p>À partir de 45€</p>
+      </div>
+
+      <div class="card">
+        <h3>Famille</h3>
+        <p>Forfait personnalisé selon le nombre de personnes.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos</h2>
+
+    <div class="about">
+      <p>
+        Bye Bye Poux est une entreprise familiale spécialisée
+        dans l’élimination des poux et des lentes à domicile.
+        Nous intervenons avec patience, discrétion et bienveillance
+        afin d’aider les familles rapidement et efficacement.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <form
+      action="https://formspree.io/f/mredgynk"
+      method="POST"
+    >
+
+      <input
+        type="text"
+        name="nom"
+        placeholder="Votre nom"
+        required
+      >
+
+      <input
+        type="tel"
+        name="telephone"
+        placeholder="Votre téléphone"
+        required
+      >
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Votre email"
+        required
+      >
+
+      <textarea
+        name="message"
+        rows="6"
+        placeholder="Décrivez votre demande..."
+        required
+      ></textarea>
+
+      <input
+        type="hidden"
+        name="_subject"
+        value="Nouveau rendez-vous anti-poux"
+      >
+
+      <button type="submit" class="btn">
+        Envoyer la demande
+      </button>
+
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Bye Bye Poux - Tous droits réservés</p>
+  </footer>
+<script>
+  const form = document.querySelector("form");
+
+  form.addEventListener("submit", function () {
+
+    setTimeout(() => {
+      form.reset();
+    }, 1000);
+
+  });
+</script>
+
+</body>
+</html>
